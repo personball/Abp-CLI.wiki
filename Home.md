@@ -1,0 +1,85 @@
+#Welcome to the Abp-CLI wiki!
+This is readme.md for chinese.  
+这里是中文版readme。
+# Abp-CLI
+
+ABP 命令行工具.  
+
+本命令行工具按照[dotnet core global tools](https://docs.microsoft.com/zh-cn/dotnet/core/tools/global-tools)构建.  
+
+# 安装
+
+    dotnet tool install -g AbpTools
+
+# 用法
+
+    abplus init YourProjectName
+
+
+    例如
+
+
+    abplus init FamilySrv.PlanFork
+
+# 帮助信息
+
+    $> abplus --help
+    1.0.3
+
+    Usage: abplus [options] [command]
+
+    Options:
+    --version  显示版本信息
+    --help     显示帮助信息
+
+    Commands:
+    init       从项目模板初始化一个新项目。
+
+    运行 'abplus [command] --help' 以查看子命令帮助。
+
+
+
+    $> abplus init --help
+    从项目模板初始化一个新项目。
+
+    Usage: abplus init [arguments] [options]
+
+    Arguments:
+    ProjectName         项目名称，默认为'AbpDemo'。
+
+    Options:
+    --help              显示帮助信息。
+    -T|--template-name  指定模板名 <GithubUserName>/<RepoName>[@<ReleaseTag>]，默认为'aspnetboilerplate/module-zero-core-template@latest'。
+    -h|--place-holder   指定项目模板中的名称占位符，默认为'AbpCompanyName.AbpProjectName'。
+    -m                  该项目是否多页应用程序？默认为否。
+    -t|--spa-type       如果是vuejs，请选择'vue'；如果是angularjs，请选择'ng'；如果是reactjs，请选择'react'。任何非法输入都会替换成'vue'。
+    -b                  重命名时开启备份。
+
+# 更多功能特性待添加
+
+1. 用于代码生成的子命令：`abplus add`。
+1. 其他子命令，欢迎通过issue提交想法.
+
+# 项目模板库规范
+
+任何人都可以通过fork [aspnetboilerplate/module-zero-core-template](https://github.com/aspnetboilerplate/module-zero-core-template)定义自己的**项目模板库**，并通过运行`abplus init -T YourGithubUserName/YourOwnProjectTemplateRepository@tagName`来初始化你的项目.  
+
+但是有两点要注意:
+
+1. 管理好**你自己的项目模板库**的版本发布（Releases），为最新版本设置**latest**标签，或在命令 -T 选项中用类似`@v1.2.3`的指定版本标签替换`@tagName`。  
+1. 请保证以下**目录结构**：
+
+```
+    |                               //根目录
+    |-angular                       //该目录可选  
+    |-aspnet-core  
+        |-src  
+            |-{PlaceHolder}.Web.Mvc //这是多页项目所在目录  
+    |-reactjs                       //该目录可选  
+    |-vue                           //该目录可选  
+    //其他目录和文件没有影响.  
+```
+
+# MIT
+
+
