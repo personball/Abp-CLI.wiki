@@ -1,6 +1,4 @@
-#Welcome to the Abp-CLI wiki!
-
-This is readme.md for chinese.  
+**This is readme.md for chinese.**  
 
 这里是中文版readme。
 
@@ -19,12 +17,14 @@ ABP 命令行工具.
     abplus init YourProjectName
 
 
-    例如
+例如
 
 
     abplus init FamilySrv.PlanFork
 
 # 帮助信息
+
+命令
 
     $> abplus --help
     1.0.3
@@ -40,7 +40,7 @@ ABP 命令行工具.
 
     运行 'abplus [command] --help' 以查看子命令帮助。
 
-
+子命令
 
     $> abplus init --help
     从项目模板初始化一个新项目。
@@ -52,10 +52,14 @@ ABP 命令行工具.
 
     Options:
     --help              显示帮助信息。
-    -T|--template-name  指定模板名 <GithubUserName>/<RepoName>[@<ReleaseTag>]，默认为'aspnetboilerplate/module-zero-core-template@latest'。
+    -T|--template-name  指定模板名 <GithubUserName>/<RepoName>[@<ReleaseTag>]，默认为
+                        'aspnetboilerplate/module-zero-core-template@latest'。
     -h|--place-holder   指定项目模板中的名称占位符，默认为'AbpCompanyName.AbpProjectName'。
     -m                  该项目是否多页应用程序？默认为否。
-    -t|--spa-type       如果是vuejs，请选择'vue'；如果是angularjs，请选择'ng'；如果是reactjs，请选择'react'。任何非法输入都会替换成'vue'。
+    -t|--spa-type       如果是vuejs，请选择'vue'；
+                        如果是angularjs，请选择'ng'；
+                        如果是reactjs，请选择'react'。
+                        任何非法输入都会替换成'vue'。
     -b                  重命名时开启备份。
 
 # 更多功能特性待添加
