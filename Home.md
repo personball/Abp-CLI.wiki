@@ -52,8 +52,9 @@ ABP 命令行工具.
 
 子命令
 
+```powershell
     $> abplus init --help
-    从项目模板初始化一个新项目。
+    从模板初始化一个新解决方案。
 
     Usage: abplus init [arguments] [options]
 
@@ -71,6 +72,25 @@ ABP 命令行工具.
                         如果是reactjs，请选择'react'。
                         任何非法输入都会替换成'vue'。
     -b                  重命名时开启备份。
+```
+
+```powershell
+    $> abplus new --help
+    创建console项目或者module项目到'aspnet-core/src'目录中，应在'aspnet-core'目录下执行。
+
+    Usage: abplus new [arguments] [options]
+
+    Arguments:
+    Identifier          'console' or 'module'
+
+    Options:
+    --help              Show help information
+    -n|--name           'console' 项目名，如'AbpCompanyName.AbpProjectName'或者   
+                        'module' 项目名，如'AbpCompanyName.AbpProjectName.AbpModuleName'
+    -T|--template-name  指定模板名 <GithubUserName>/<RepoName>[@<ReleaseTag>]，默认为
+                        'aspnetboilerplate/module-zero-core-template@latest'。
+    -h|--place-holder   指定项目模板中的名称占位符，默认为'AbpCompanyName.AbpProjectName'。
+```
 
 # 更多功能特性待添加
 
