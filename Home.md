@@ -14,20 +14,28 @@ ABP 命令行工具.
 
 # 用法
 
-    abplus init YourProjectName
+## 初始化解决方案
 
+    abplus init YourProjectName
 
 例如
 
-
     abplus init FamilySrv.PlanFork
+
+## 新建console项目或module项目
+
+    abplus new console -n YourProjectName -T personball/abplus-zero-template
+
+例如
+
+    abplus new console -n Abplus.Demo -T personball/abplus-zero-template
 
 # 帮助信息
 
 命令
 
     $> abplus --help
-    1.0.3
+    1.2.0
 
     Usage: abplus [options] [command]
 
@@ -36,7 +44,9 @@ ABP 命令行工具.
     --help     显示帮助信息
 
     Commands:
-    init       从项目模板初始化一个新项目。
+    init       从项目模板初始化一个新解决方案。
+    new        创建console项目或者module项目到'aspnet-core/src'目录中，  
+               应在'aspnet-core'目录下执行。  
 
     运行 'abplus [command] --help' 以查看子命令帮助。
 
@@ -65,6 +75,7 @@ ABP 命令行工具.
 # 更多功能特性待添加
 
 1. 用于代码生成的子命令：`abplus add`。
+1. 用于命令默认选项配置的子命令: `abplus set`。
 1. 其他子命令，欢迎通过issue提交想法.
 
 # 项目模板库规范
@@ -84,8 +95,14 @@ ABP 命令行工具.
             |-{PlaceHolder}.Web.Mvc //这是多页项目所在目录  
     |-reactjs                       //该目录可选  
     |-vue                           //该目录可选  
+    |-console                       //'abplus new console...' 子命令模板存放目录  
+    |-module                        //'abplus new module...' 子命令模板存放目录    
     //其他目录和文件没有影响.  
 ```
+
+# 本地模板文件存放目录
+
+从版本1.2.0开始，命令会将从GitHub上拉取的项目模板zip包存放于用户主目录下的AppData\Roaming\Abplus目录下，例如`C:\Users\perso\AppData\Roaming\Abplus`，以避免重复拉取代码，提高执行效率。
 
 # MIT
 
